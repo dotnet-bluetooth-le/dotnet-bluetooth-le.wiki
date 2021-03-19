@@ -1,1 +1,0 @@
-Want to ask you a question: about Bluetooth LE plugin for Xamarin, the support of Android is 4.3. What's the meaning: only support 4.3 or support 4.3 and later? Same question to support of ios. Does it support Bluetooth central/peripheral or BLE central/peripheral?
